@@ -1,12 +1,14 @@
-# PhotoDock
+# PhotoQuay
 
-A local-first photography workstation for macOS on Apple Silicon. PhotoDock
+*Formerly PhotoDock. Live page: https://fishyj10312.github.io/PhotoQuay/*
+
+A local-first photography workstation for macOS on Apple Silicon. PhotoQuay
 receives photos from the camera over the local network, imports memory cards,
 verifies and archives the originals, keeps a second copy on a NAS, lets you
 browse and rate pictures with Lightroom Classic XMP kept in sync, and builds
 multi-frame composites such as computational long exposures.
 
-Everything runs on your own Mac. PhotoDock does not upload photos or use them
+Everything runs on your own Mac. PhotoQuay does not upload photos or use them
 for training.
 
 [中文说明](README.zh-CN.md)
@@ -88,7 +90,7 @@ This repository contains no model weights and no camera vendor SDK.
 - **Person segmentation (DeepLabV3 MobileNetV3, torchvision).** Used by the
   experimental passer-by removal. Convert the official weights yourself with
   `qa/export_person_model_v0423.py`; see [models/README.md](models/README.md).
-  Redistribution terms for these weights have not been confirmed, so PhotoDock
+  Redistribution terms for these weights have not been confirmed, so PhotoQuay
   does not ship them.
 - **Small-person detection (YOLOX-S, OpenCV Zoo, Apache-2.0).** Optional.
   Download the pinned file listed in
@@ -135,6 +137,6 @@ only on a network you trust.
 
 ## License
 
-PhotoDock's own code is licensed under the [Apache License 2.0](LICENSE).
+PhotoQuay's own code is licensed under the [Apache License 2.0](LICENSE).
 Third-party components keep their own licenses; see
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
